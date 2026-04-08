@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body{
+  margin: 0px;
+  font-family: 'Press Start 2P', monospace;
+  text-transform: uppercase;
+  background-color:rgb(145, 90, 90);
+  line-height: 1.6;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  background-color: white;
+  border: 4px solid black;
+  padding: 10px 14px;
+  font-size: 10px;
+}
+
+.navbar a:active {
+  transform: translate(4px, 4px);
+}
+
+.game-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  margin-top: 30px;
+}
+
+h2{
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+/* input box */
+.name-section input {
+  width: 200px;
+  padding: 10px;
+  border: 4px solid black;
+  background-color: white;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* health bar */
+.health-section progress {
+  width: 500px;
+  height: 24px;
+  border: 6px solid black;
+  background-color: white;
+}
+
+.health-section progress::-webkit-progress-bar {
+  background-color: white;
+}
+
+/* monster */
+.the-image img {
+  width: 200px;
+  display: block;
+}
+
+@keyframes shake-it {
+  0% { transform: translateX(0px); }
+  50% { transform: translateX(-15px); } 
+  100% { transform: translateX(0px); }    
+}
+
+.the-image img:active {
+  animation: shake-it 0.2s; 
+}
+
+/* red button */
+.attack-button button {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  color: black;
+  background-color: red;
+  border: 4px solid black;
+  padding: 12px 18px;
+  box-shadow: 4px 4px 0 black;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.attack-button button:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 black;        
+}
+
+/* checkboxes */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  font-size: 10px;
+}
+
+.checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: black;
+}
+
+/* --- quest section --- */
+.quests {
+  position: fixed;
+  right: 20px;
+  top: 100px;
+  width: 250px;
+  background-color: white;
+  border: 4px solid black;
+  padding: 15px;
+  box-shadow: 6px 6px 0px black;
+  z-index: 100;
+}
+
+.quests h2 {
+  font-size: 10px;
+}
+
+.quests .checkbox {
+  justify-content: flex-start; 
+  margin-bottom: 8px;
+}

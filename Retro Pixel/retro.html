@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retro Pixel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#">level 1</a>
+    <a href="#">level 2</a>
+    <a href="#">Bossfight</a>
+  </nav>
+
+  <main class="game-box">
+    <section class="name-section">
+      <h2>Name Your Hero</h2>
+      <input type="text" placeholder="Hero">
+    </section>
+
+    <section class="health-section">
+      <h2>Health</h2>
+      <progress value="35" max="100"></progress>
+    </section>
+
+    <section class="monster-pic">
+      <div class="the-image">
+        <img id="monster-img" src="space monster.png" alt="Space Monster">
+      </div>
+    </section>
+
+    <section class="attack-button">
+      <button type="button" onclick="document.getElementById('monster-img').style.animation='none'; setTimeout(() => document.getElementById('monster-img').style.animation='shake-it 0.2s', 5);">
+        Attack
+      </button>
+    </section>
+
+    <section class="quests">
+      <h2>Quest</h2>
+      <label class="checkbox">
+        <input type="checkbox">
+        <span>Complete Level 1</span>
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox">
+        <span>Use 1 health item </span>
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox">
+        <span>Defeat the Space Monster</span>
+      </label>
+    </section>
+  </main>
+
+</body>
+</html>
